@@ -1,0 +1,3 @@
+#!/bin/bash
+read -p "Enter your roll no :" num
+echo "My roll no is: $num"
